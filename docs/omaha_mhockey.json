@@ -4,7 +4,7 @@
   "gender": "men",
   "sport": "hockey",
   "conference": "NCHC",
-  "generated_at": "2026-12-02T06:44:01Z",
+  "generated_at": "2026-12-03T11:08:15Z",
   "source_stats_url": "https://omahamavs.com/sports/mens-ice-hockey/stats/2026-27",
   "source_roster_url": "https://omahamavs.com/sports/mens-ice-hockey/roster/print",
   "site_style": "New Style (Sidearm Nuxt/Vue)",
@@ -54,23 +54,6 @@
       "pn_pim": "2-4"
     },
     {
-      "number": "83",
-      "name": "Parker Berge",
-      "position": "D",
-      "year": "SR",
-      "is_goalie": "false",
-      "gp": "14",
-      "g": "2",
-      "a": "8",
-      "pts": "10",
-      "sh": "31",
-      "blk": "4",
-      "ppg": "0",
-      "shg": "0",
-      "gwg": "0",
-      "pn_pim": "1-2"
-    },
-    {
       "number": "23",
       "name": "Maxime Pellerin",
       "position": "F",
@@ -85,6 +68,23 @@
       "ppg": "1",
       "shg": "0",
       "gwg": "1",
+      "pn_pim": "1-2"
+    },
+    {
+      "number": "83",
+      "name": "Parker Berge",
+      "position": "D",
+      "year": "SR",
+      "is_goalie": "false",
+      "gp": "14",
+      "g": "2",
+      "a": "7",
+      "pts": "9",
+      "sh": "31",
+      "blk": "4",
+      "ppg": "0",
+      "shg": "0",
+      "gwg": "0",
       "pn_pim": "1-2"
     },
     {
@@ -173,6 +173,23 @@
       "pn_pim": "2-4"
     },
     {
+      "number": "8",
+      "name": "Marcus Broberg",
+      "position": "D",
+      "year": "JR",
+      "is_goalie": "false",
+      "gp": "12",
+      "g": "2",
+      "a": "4",
+      "pts": "6",
+      "sh": "20",
+      "blk": "13",
+      "ppg": "1",
+      "shg": "0",
+      "gwg": "1",
+      "pn_pim": "1-2"
+    },
+    {
       "number": "39",
       "name": "Ma\u00ebl Lavigne",
       "position": "F",
@@ -222,23 +239,6 @@
       "shg": "0",
       "gwg": "0",
       "pn_pim": "6-12"
-    },
-    {
-      "number": "8",
-      "name": "Marcus Broberg",
-      "position": "D",
-      "year": "JR",
-      "is_goalie": "false",
-      "gp": "12",
-      "g": "2",
-      "a": "3",
-      "pts": "5",
-      "sh": "20",
-      "blk": "13",
-      "ppg": "1",
-      "shg": "0",
-      "gwg": "1",
-      "pn_pim": "1-2"
     },
     {
       "number": "38",
